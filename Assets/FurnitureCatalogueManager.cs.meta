@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 54f2c1e1300cb354483a420073eb6625
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - furniturePrefab: {fileID: 68823093484841235, guid: b352ebe7ba833ef44b9c20692f230ead, type: 3}
+  - contentPanel: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
